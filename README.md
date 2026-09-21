@@ -5,7 +5,8 @@
 [![Linkedin](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/amin-berjaoui-tahmaz/)
 [![Gmail](https://img.shields.io/badge/-Gmail-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:amine.berjawi123@gmail.com)
 
-- 🌱 I work as an Embedded Computer Vision Engineer.
+- 🚢 I work as an AI Engineer at a maritime company.
+- 🌱 Previously, I worked as an Embedded Computer Vision Engineer.
 - 🔭 I graduated with an MSc Robotics from [Technische Universiteit Delft (TU Delft)](https://www.tudelft.nl/en/) with my thesis "Hierarchical Reinforcement Learning for Sequential Contact Tasks".
 
 <!--
