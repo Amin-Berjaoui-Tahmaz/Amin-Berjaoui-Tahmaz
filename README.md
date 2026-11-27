@@ -15,7 +15,6 @@ Most of what I build is applied ML that has to run somewhere real: a CPU in a gr
 
 - [Path-Planning-Project](https://github.com/Amin-Berjaoui-Tahmaz/Path-Planning-Project): Informed-RRT* for a mobile base with a 2-link arm, plus trajectory smoothing and PID tracking
 - [FastSLAM](https://github.com/Amin-Berjaoui-Tahmaz/FastSLAM): particle-filter SLAM and a grid planner in MATLAB, driving a Husky in Gazebo over ROS
-- [Bipedal-Walker-PPO](https://github.com/Amin-Berjaoui-Tahmaz/Bipedal-Walker-PPO): PPO hyperparameter sweep on BipedalWalker-v3
 
 **Tools I use most:** Python, PyTorch, ONNX Runtime, OpenCV, ROS, Docker, Linux, uv
 
