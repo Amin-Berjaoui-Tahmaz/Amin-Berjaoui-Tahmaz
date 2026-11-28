@@ -2,7 +2,7 @@
 
 AI engineer at a maritime company. Before that I worked as an embedded computer vision engineer, and before that I did an MSc in Robotics at TU Delft. My thesis was on hierarchical reinforcement learning for sequential contact tasks on a Franka Panda.
 
-Most of what I build is applied ML that has to run somewhere real: a CPU in a greenhouse, a cron job on a small server, a robot arm. I care about honest evaluation (no leaky splits, always compare against a simple baseline) and about tools that someone else can actually run.
+Most of what I build is applied ML that has to run somewhere real: a GPU in a greenhouse, a cron job on a small server, a robot arm. I care about honest evaluation (no leaky splits, always compare against a simple baseline) and about tools that someone else can actually run.
 
 ### Recent work
 
